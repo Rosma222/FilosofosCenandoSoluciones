@@ -1,0 +1,2 @@
+Aquí se ilustran algunas de las soluciones al problema de concurrencia en sistemas operativos conocido como: El problema de los filosofos cenando.
+Los códigos fueron desarrollados en C++ a modo ejemplificador
